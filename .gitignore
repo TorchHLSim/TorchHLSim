@@ -1,0 +1,24 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+
+# Logs
+*.log
+
+# Virtual environments
+.venv/
+
+# Generated DAG inputs and experiment outputs
+*.ini
+*.json
+*.jsonl
+
+# DAG generator configurations
+!/tools/dag_generator/dag_config.json
+!/tools/dag_generator/configs/*.json
+
+# Keep the launch configuration, but not per-user VS Code settings.
+!/.vscode/launch.json
+
+# Whitelist the default example DAGs
+!/dags/dag.ini

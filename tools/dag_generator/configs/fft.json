@@ -1,0 +1,12 @@
+{
+  "mode": "fft",
+  "parameters": {
+    "size": [4, 8, 16, 32],
+    "processors": [4, 8, 16, 32],
+    "beta": [0.1, 0.2, 0.5, 1, 2],
+    "ccr": [0.1, 0.2, 0.5, 1, 2, 5, 10],
+    "average_cost": [50]
+  },
+  "graphs_per_combination": 5,
+  "seed": null
+}

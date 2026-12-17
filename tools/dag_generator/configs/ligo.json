@@ -1,0 +1,11 @@
+{
+  "mode": "ligo",
+  "parameters": {
+    "size": [7, 14, 24, 49, 99],
+    "processors": [4, 8, 16, 32],
+    "beta": [0.1, 0.2, 0.5, 1, 2],
+    "ccr": [0.1, 0.2, 0.5, 1, 2, 5, 10]
+  },
+  "graphs_per_combination": 5,
+  "seed": null
+}

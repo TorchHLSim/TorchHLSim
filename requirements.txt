@@ -1,0 +1,12 @@
+# Install the appropriate CPU or CUDA PyTorch build first; see README.md.
+torch>=2.11.0
+torch-geometric>=2.8.0
+
+# Notebook examples and runtime plotting.
+numpy>=2.2.6
+matplotlib>=3.10.9
+ipykernel>=7.3.0
+notebook
+
+# Example 3 prepares SAGA in a separate environment.
+uv>=0.12.11

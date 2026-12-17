@@ -1,0 +1,16 @@
+{
+  "mode": "random",
+  "parameters": {
+    "tasks": [10, 20, 30, 40, 50, 60, 70, 80, 90, 100],
+    "processors": [4, 8, 16, 32],
+    "fat": [0.1, 0.4, 0.8],
+    "density": [0.2, 0.8],
+    "regular": [0.2, 0.8],
+    "jump": [1, 2, 4],
+    "beta": [0.1, 0.2, 0.5, 1, 2],
+    "ccr": [0.1, 0.2, 0.5, 1, 2, 5, 10],
+    "average_cost": [50]
+  },
+  "graphs_per_combination": 1,
+  "seed": null
+}

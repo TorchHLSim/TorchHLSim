@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: always launch simulate.py",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/simulate.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "--dag-dir", "dags",
+                "--algorithm", "heft",
+                "--output", "simulation_results/results_test.json"
+            ]
+        }
+    ]
+}
